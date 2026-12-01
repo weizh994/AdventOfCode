@@ -89,3 +89,9 @@ __MACOSX/
 # Test outputs
 test-output/
 input
+
+
+# Added by cargo
+
+/target
+Cargo.toml
